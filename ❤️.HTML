@@ -1,0 +1,244 @@
+<HTml>
+
+<body>
+
+<audio id="audio" src="Gera MX - Huracán.mp3"></audio>
+
+<script>
+    const audio = document.getElementById('audio');
+
+    // Ajustamos volumen al 50%
+    audio.volume = 0.5;
+
+    // Solo se puede iniciar una vez con cualquier clic
+    const startAudio = () => {
+        audio.play();
+        document.removeEventListener('click', startAudio); // eliminamos el listener
+
+        // Evitar que el usuario pause el audio
+        audio.addEventListener('pause', () => {
+            audio.play();
+        });
+    };
+
+    // Escucha cualquier clic en la página
+    document.addEventListener('click', startAudio);
+</script>
+
+</body>
+
+
+
+
+
+
+<!-- ================= NUBES ================= -->
+
+<style>
+
+/* Nubes esponjosas */
+.cloud {
+    position: absolute;
+    width: var(--size);
+    height: calc(var(--size) * 0.6);
+
+    background: radial-gradient(circle at 30% 30%, #ffffff, #e6f2ff);
+    border-radius: 50%;
+
+    box-shadow:
+        20px 10px 0 0 #ffffff,
+        40px 5px 0 0 #ffffff,
+        60px 15px 0 0 #f0f8ff,
+        30px 20px 0 0 #ffffff,
+        10px 15px 0 0 #fef5ff,
+        50px 20px 0 0 #ffffff;
+
+    filter: blur(1.5px);
+    opacity: 0.95;
+}
+
+/* Movimiento derecha */
+@keyframes moveRight {
+    0% { transform: translateX(-20vw); }
+    100% { transform: translateX(120vw); }
+}
+
+/* Movimiento izquierda */
+@keyframes moveLeft {
+    0% { transform: translateX(120vw); }
+    100% { transform: translateX(-20vw); }
+}
+
+.cloud.right {
+    animation: moveRight linear infinite;
+}
+
+.cloud.left {
+    animation: moveLeft linear infinite;
+}
+
+/* Fondo opcional */
+body {
+    margin: 0;
+    overflow: hidden;
+    background: linear-gradient(#f67a7a, #ffbf5e);
+}
+
+</style>
+
+<!-- Contenedor -->
+<div id="nubes"></div>
+
+<script>
+
+/* Generar 25 nubes */
+const contenedor = document.getElementById("nubes");
+
+for (let i = 0; i < 25; i++) {
+
+    let nube = document.createElement("div");
+    nube.classList.add("cloud");
+
+    // Dirección aleatoria
+    if (Math.random() > 0.5) {
+        nube.classList.add("right");
+    } else {
+        nube.classList.add("left");
+    }
+
+    // Tamaño aleatorio
+    let size = Math.random() * 100 + 60;
+    nube.style.setProperty("--size", size + "px");
+
+    // Altura aleatoria
+    nube.style.top = Math.random() * 90 + "%";
+
+    // Velocidad aleatoria
+    nube.style.animationDuration = (Math.random() * 15 + 10) + "s";
+
+    contenedor.appendChild(nube);
+}
+
+
+</script>
+    
+<style type="text/css">
+body {
+	background-color: rgb(17, 201, 243);
+}
+</style>
+<center>
+    
+<table border="0" width="80%" heigth="80%">
+    <div style="margin-top: 70px;">
+    <tr>
+
+    
+    <td width="60%">
+<center>
+<style>
+
+/* ================= PERGAMINO ================= */
+.pergamino {
+    position: relative; /* CLAVE para columna */
+    width: 85%;
+    margin-top: 20px; /* opcional, espacio arriba */
+    
+    background: linear-gradient(180deg, #ecd8a2, #ecd8a2);
+    border: 2px solid #c2a45d;
+    border-radius: 14px;
+    padding: 30px 40px;
+
+    box-shadow:
+        inset 0 0 30px rgba(0,0,0,0.15),
+        0 20px 40px rgba(0,0,0,0.3);
+
+    animation: wobble 6s ease-in-out infinite;
+}
+
+
+.pergamino::before { top: -15px; }
+.pergamino::after { bottom: -15px; }
+
+/* Animación suave */
+@keyframes wobble {
+    0%, 100% {
+        transform: rotate(0deg);
+    }
+    50% {
+        transform: rotate(1deg);
+    }
+}
+
+th {
+    font-size: 1.1em;
+    text-align: left;
+}
+
+td {
+    font-size: 1em;
+}
+
+</style>
+
+<!-- USO DENTRO DE TU COLUMNA -->
+<div class="pergamino">
+
+    <!-- AQUÍ VA TU CONTENIDO -->
+<p style="text-align: justify;">Hoy me siento frente a estas palabras con el corazón en la mano, intentando decirte lo que a veces me cuesta expresar de frente.
+
+Quiero empezar con algo que nace desde lo más profundo de mí PERDON 😔
+<br>. Perdón por mis errores, por mis actitudes, por los rasgos de mí que te han lastimado y también por las acciones recientes que no han estado a la altura de lo que mereces. Sé que no basta con decirlo, pero es el primer paso de todo lo que quiero cambiar.
+
+Me duele saber que, siendo alguien tan importante para mí, he sido yo quien te ha causado tristeza. Porque si algo tengo claro es que no quiero perderte. No quiero que lo que hemos construido, todo lo que hemos compartido, se convierta en un recuerdo lejano.
+
+Gracias… gracias por cada momento. Por cada sonrisa, por cada instante en el que el mundo parecía detenerse cuando estábamos juntos. Eres como esas estrellas que iluminan incluso las noches más oscuras, como una flor que florece incluso en medio del caos… y yo he tenido la fortuna de estar cerca de esa luz, de esa belleza.
+
+A veces siento que lo nuestro es como el universo: inmenso, complejo, lleno de misterios… pero también lleno de cosas hermosas que valen la pena descubrir y cuidar. Y si me das la oportunidad, quiero seguir explorándolo contigo, con más cuidado, con más amor, con más conciencia.
+
+Quiero que sepas algo, pase lo que pase:
+yo te quiero, y te voy a querer siempre 💌.
+
+No importa el tiempo, no importan las circunstancias… hay sentimientos que no desaparecen, solo aprenden a transformarse, y el mío por ti es uno de ellos. Siempre voy a estar ahí para ti, en la forma que la vida nos permita, pero siempre presente.
+
+Y sí… voy a luchar ⚔️. Voy a luchar por ti, por nosotros, por lo que sentimos. Porque hay personas que llegan una vez en la vida y tú eres una de ellas 🫂. No eres alguien que simplemente se deja ir.
+
+Si el amor es como una flor, quiero aprender a cuidarla mejor.
+Si es como el espacio, quiero aprender a no perderme en él, sino a encontrarme contigo dentro de él.
+
+Con todo lo que soy, con todo lo que siento…
+<br>
+<br>
+— ATTE: Jesús (El hombre que te ama de verdad 💌)
+</p>
+</div>
+    </td></center>
+        <td width="40%">
+
+<style>
+
+/* Avión */
+.avion {
+    width: 500px; /* puedes cambiar tamaño */
+    
+    animation: volar 3s ease-in-out infinite;
+}
+
+/* Animación de vuelo suave */
+@keyframes volar {
+    0%   { transform: translateY(0px); }
+    50%  { transform: translateY(-25px); } /* sube poquito */
+    100% { transform: translateY(0px); }
+}
+
+</style>
+
+<!-- Imagen -->
+<img src="avion.png" class="avion">
+
+            
+        </td>
+</tr>
+</table>
+</center>
+</HTml>
